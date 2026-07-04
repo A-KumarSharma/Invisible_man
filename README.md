@@ -8,9 +8,8 @@ The program captures the background first and then replaces the detected person 
 
 ## 📸 Demo
 
-<p align="center">
-  <img src="demo.gif" width="700">
-</p>
+<img width="537" height="498" alt="image" src="https://github.com/user-attachments/assets/bb8685d2-87dd-4177-a1d3-b7bfdd82a538" />
+
 
 
 ---
